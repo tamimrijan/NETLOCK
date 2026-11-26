@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NETLOCK</string>
+    <string name="vpn_session_name">NETLOCK local firewall</string>
+    <string name="channel_status">Firewall status</string>
+    <string name="channel_status_desc">Persistent notification that shows whether the firewall is running.</string>
+    <string name="channel_alerts">Firewall alerts</string>
+    <string name="channel_alerts_desc">Alerts when the firewall stops unexpectedly.</string>
+    <string name="channel_schedules">Schedules</string>
+    <string name="channel_schedules_desc">Notices when a blocking schedule starts or ends.</string>
+</resources>

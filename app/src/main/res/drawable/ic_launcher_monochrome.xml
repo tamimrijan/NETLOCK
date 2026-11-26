@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NETLOCK logo: an N whose top carries a padlock shackle. Drawn on a 104-unit grid,
+     scaled into the adaptive-icon safe zone (66 dp circle). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.82" android:scaleY="0.82"
+        android:translateX="2" android:translateY="3">
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="7" android:strokeLineCap="round"
+            android:pathData="M34,42V32A18,18 0,0 1,70,32V42" />
+        <path android:fillColor="#FFFFFF"
+            android:pathData="M31,40h6a3,3 0,0 1,3,3v36a3,3 0,0 1,-3,3h-6a3,3 0,0 1,-3,-3v-36a3,3 0,0 1,3,-3z" />
+        <path android:fillColor="#FFFFFF"
+            android:pathData="M67,40h6a3,3 0,0 1,3,3v36a3,3 0,0 1,-3,3h-6a3,3 0,0 1,-3,-3v-36a3,3 0,0 1,3,-3z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M28,40L40,40L76,82L64,82z" />
+    </group>
+</vector>
