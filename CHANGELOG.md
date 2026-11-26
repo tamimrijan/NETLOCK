@@ -17,7 +17,7 @@ First public release.
 - **Optional Wi-Fi-only / mobile-only rules**, with their limits explained in the app.
 - **Activity screen:** 7-day chart, most-blocked apps and firewall event log. Stores counts only, kept for 7 days.
 - **Reliability:** foreground service with an accurate status notification, restart after reboot, Always-on VPN support, watchdog, unexpected-stop alerts, honest "stopped" states, and VPN-conflict detection and warning.
-- **Material 3 Expressive UI** in the same design language as Otter: teal/slate palette, coral for blocked states, floating pill navigation, segmented lists, expressive shapes, light/dark/system themes, optional wallpaper colours, shape-morphing firewall control.
+- **Material 3 Expressive UI**: teal/slate palette, coral for blocked states, floating pill navigation, segmented lists, expressive shapes, light/dark/system themes, optional wallpaper colours, shape-morphing firewall control.
 - **Settings in tabs** (Firewall, Theme, Alerts, Privacy, About); About holds developer details (GitHub, Instagram), acknowledgements and licence.
 - Blocked DNS lookups are answered with a cacheable NXDOMAIN, which cut blocked-app DNS retries roughly fourfold in testing.
 - In-app privacy policy and a "What NETLOCK can and can't block" page.
